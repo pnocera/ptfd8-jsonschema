@@ -1849,7 +1849,8 @@
             "Postprocess",
             "Sign",
             "Ocr",
-            "Upload"
+            "Upload",
+            "BookAssemble"
           ]
         },
         "input": {
